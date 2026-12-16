@@ -1,0 +1,30 @@
+[project]
+name = "michigan-lstm-vs-nwm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nafis Sazeed", email = "sazeedn@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dask>=2026.11.0",
+    "dataretrieval>=1.5.0",
+    "folium>=1.0.0",
+    "fsspec>=2026.9.0",
+    "geopandas>=1.2.1",
+    "matplotlib>=3.11.2",
+    "neuralhydrology>=1.13.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "s3fs>=2026.9.0",
+    "xarray>=2026.12.0",
+    "zarr>=3.4.2",
+]
+
+[project.scripts]
+michigan-lstm-vs-nwm = "michigan_lstm_vs_nwm:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
